@@ -1,0 +1,4 @@
+Here are the options:
+1. add an employee.
+2. remove an employee.
+3. edit an employee.
